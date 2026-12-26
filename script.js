@@ -2,7 +2,7 @@
 const CONFIG = {
   whatsapp: "9670900248",   // country code + number, bina + ya space
   phone: "+91 9670900248",
-  email: "shakshi@gmail.com",
+  email: "shakshi96709@gmail.com",
   facebook: "https://facebook.com/",
   instagram: "https://instagram.com/",
   linkedin: "https://linkedin.com/",
