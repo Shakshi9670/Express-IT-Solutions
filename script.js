@@ -1,8 +1,8 @@
 // ===== YAHAN APNI DETAILS BADLEIN =====
 const CONFIG = {
-  whatsapp: "910000000000",   // country code + number, bina + ya space
-  phone: "+91 00000 00000",
-  email: "info@example.com",
+  whatsapp: "9670900248",   // country code + number, bina + ya space
+  phone: "+91 9670900248",
+  email: "shakshi@gmail.com",
   facebook: "https://facebook.com/",
   instagram: "https://instagram.com/",
   linkedin: "https://linkedin.com/",
